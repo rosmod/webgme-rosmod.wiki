@@ -21,6 +21,6 @@ Information covered:
 * Detail how to integrate ROSMOD into existing ROS systems
 * Showcase HFSM ( #154 ) integration and modeling / development process
 * Showcase library development and integration
-* Discuss catkin tools build system and development of system libraries (both catkin packages and regular system * libraries)
+* Discuss catkin tools build system and development of system libraries (both catkin packages and regular system libraries)
 * Show debugging with ResultsViz and how to properly use it
 * Showcase openmct and rosbridge integration ( #172 )
