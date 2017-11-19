@@ -13,3 +13,14 @@ In depth:
 2. How to model systems
 3. How to model deployments 
 4. How to run experiments
+
+Information covered:
+
+* Discussion of ROS or pointers to ROS wiki pages
+* Gifs / youtube video links that show operation of ROSMOD
+* Detail how to integrate ROSMOD into existing ROS systems
+* Showcase HFSM ( #154 ) integration and modeling / development process
+* Showcase library development and integration
+* Discuss catkin tools build system and development of system libraries (both catkin packages and regular system * libraries)
+* Show debugging with ResultsViz and how to properly use it
+* Showcase openmct and rosbridge integration ( #172 )
