@@ -6,6 +6,7 @@
 6. Setting up a target : how to configure and manage target devices
 
 In depth:
+
 0. What is a component and what is the software model (both modeling and execution)
 1. How to develop software 
 1.1. How to create HFSMs
