@@ -18,6 +18,7 @@ In depth:
 Information covered:
 
 * Discussion of ROS or pointers to ROS wiki pages
+* Which properties require recompilation and which don't
 * Gifs / youtube video links that show operation of ROSMOD
 * Detail how to integrate ROSMOD into existing ROS systems
 * Showcase HFSM ( #154 ) integration and modeling / development process
