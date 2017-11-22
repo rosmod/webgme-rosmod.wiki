@@ -6,6 +6,10 @@
 6. Setting up a target : how to configure and manage target devices
 7. Common pitfalls/errors and how to overcome them
 
+Common Errors: 
+
+* linker/scoping errors that are not caught until runtime (undefined symbol....)
+
 In depth:
 
 0. What is a component and what is the software model (both modeling and execution)
