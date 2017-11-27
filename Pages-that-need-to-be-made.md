@@ -30,3 +30,7 @@ Information covered:
 * Discuss catkin tools build system and development of system libraries (both catkin packages and regular system libraries)
 * Show debugging with ResultsViz and how to properly use it
 * Showcase openmct and rosbridge integration ( #172 )
+* proper ways to set up packages:
+ * a pacakge for all message/service definitions
+ * arch-specific components should be in their own packages
+ * use advertised services/ advertised messages within all component containing packages
