@@ -1,0 +1,1 @@
+[ROS - The Robot Operating System](www.ros.org) is not an _operating system_ but a _middleware_ and set of libraries that facilitates the development and execution of distributed robotic systems.
