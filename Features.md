@@ -13,7 +13,7 @@
 
 * Integrated Hierarchical Finite State Machine (HFSM) Modeling, Simulation, and Code Generation 
 
-        See [webgme-hfsm](https://github.com/finger563/webgme-hfsm) for documentation, walkthroughs, videos, etc.
+  See [webgme-hfsm](https://github.com/finger563/webgme-hfsm) for documentation, walkthroughs, videos, etc.
 
 * Fully integrated code generation, compilation, and deployment
 
