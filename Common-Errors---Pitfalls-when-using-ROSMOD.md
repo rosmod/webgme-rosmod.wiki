@@ -1,3 +1,3 @@
 * **Nodes / Components are failing when running an experiment**
 
-  Check the `stderr.log` of the Node, if you see `undefined symbol` then check to make sure you properly prefixed any functions you defined / declared in the Components.  If you _declare_ a function in **SomeComponent**'s `Members`, then you will need to makes sure the function _definition_ contains the `SomeComponent::` prefix in the `Definitions`.
+  Check the `stderr.log` of the Node, if you see `undefined symbol` then check to make sure you properly prefixed any functions you defined / declared in the Components.  If you _declare_ a function in **SomeComponent**'s `Members`, then you will need to makes sure the function _definition_ contains the `SomeComponent::` prefix in the `Definitions`.  If that is not the issue, then check to see that any `Library` that you're using that has source files in it properly has checked `CompilesToSO` and any `Link Libraries` are properly defined.
