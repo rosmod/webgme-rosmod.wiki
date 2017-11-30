@@ -13,8 +13,9 @@ Common Errors:
 In depth:
 
 0. What is a component and what is the software model (both modeling and execution)
-1. How to develop software 
-1.1. How to create HFSMs
+1. How to develop software
+
+    1.1. How to create HFSMs
 2. How to model systems
 3. How to model deployments 
 4. How to run experiments
