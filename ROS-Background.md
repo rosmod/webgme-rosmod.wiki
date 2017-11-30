@@ -17,5 +17,5 @@ ROSMOD is built upon ROS, so you can use:
 
 Additionally, ROSMOD adds (to each `Component`):
 
-* `config`
-* `logger`
+* `config`: a [JsonCPP](https://github.com/open-source-parsers/jsoncpp) structure which should be accessed as `config["User Configuration"]` which will contain all the information supplied within the `User Configuration` attribute of the `Component`.
+* `logger`: a [Logger](https://github.com/rosmod/rosmod-comm/blob/master/src/rosmod_actor/include/rosmod_actor/logger.hpp) which can be used to save text and data in a way that will be automatically timestamped and will be automatically plotted by the WebGME-ROSMOD server in the `ResultsViz`.
