@@ -1,3 +1,10 @@
+* Integrated support for run-time monitoring using [ROS Bridge](http://wiki.ros.org/rosbridge_suite)
+
+* Integrated support for run-time mission control / command and telemetry using [NASA OpenMCT](www.github.com/nasa/openmct) and [ROSMCT](www.github.com/rosmod/rosmct)
+
+* Integrated Hierarchical Finite State Machine (HFSM) Modeling, Simulation, and Code Generation 
+
+  See [webgme-hfsm](https://github.com/finger563/webgme-hfsm) for documentation, walkthroughs, videos, etc.
 
 * Collaborative, automatically versioned web-based development
 
@@ -10,10 +17,6 @@
 * Fully integrated code development, with documentation generation
 
 	![Integrated code editing with syntax highlighting](./img/codeEditor.png)
-
-* Integrated Hierarchical Finite State Machine (HFSM) Modeling, Simulation, and Code Generation 
-
-  See [webgme-hfsm](https://github.com/finger563/webgme-hfsm) for documentation, walkthroughs, videos, etc.
 
 * Fully integrated code generation, compilation, and deployment
 
