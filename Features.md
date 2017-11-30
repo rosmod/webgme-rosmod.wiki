@@ -1,6 +1,6 @@
 * Integrated support for run-time monitoring using [ROS Bridge](http://wiki.ros.org/rosbridge_suite)
 
-* Integrated support for run-time mission control / command and telemetry using [NASA OpenMCT](www.github.com/nasa/openmct) and [ROSMCT](www.github.com/rosmod/rosmct)
+* Integrated support for run-time mission control / command and telemetry using [NASA OpenMCT](http://www.github.com/nasa/openmct) and [ROSMCT](http://www.github.com/rosmod/rosmct)
 
 * Integrated Hierarchical Finite State Machine (HFSM) Modeling, Simulation, and Code Generation 
 
