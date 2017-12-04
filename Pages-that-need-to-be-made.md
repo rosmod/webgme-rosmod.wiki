@@ -10,6 +10,8 @@ Common Errors:
 
 * linker/scoping errors that are not caught until runtime (undefined symbol....)
 
+* skim through issues and slack channels for issues that have been encountered and their solutions
+
 In depth:
 
 0. What is a component and what is the software model (both modeling and execution)
