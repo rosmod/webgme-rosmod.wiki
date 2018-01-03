@@ -5,6 +5,7 @@
 5. Getting set up (client) : how to connect to and use a ROSMOD server
 6. Setting up a target : how to configure and manage target devices
 7. Common pitfalls/errors and how to overcome them
+8. How to integrate into / with existing ROS systems and ROS Packages
 
 Common Errors: 
 
